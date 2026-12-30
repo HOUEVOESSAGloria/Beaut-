@@ -1,6 +1,9 @@
 h1 {
     font-family: Arial, Helvetica, ;
 }
+body{
+    font-size:16px;
+}
 #JK {
     color: rgb(212, 14, 113);
 }
