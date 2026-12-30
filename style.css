@@ -2,7 +2,7 @@ h1 {
     font-family: Arial, Helvetica, ;
 }
 body {
-    font-size: 30px;
+    font-size: 15px;
 }
 #JK {
     color: rgb(212, 14, 113);
@@ -159,4 +159,75 @@ header{
 }
 b {
     color: rgb(240, 123, 143);
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    overflow-x: hidden;
+  }
+
+  h1 {
+    font-size: 38px;
+    line-height: 1.1;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 28px;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  h6 {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  header, .YZE, .AZ2, .AIZ, .FOE, .container, section {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0;
+    width: 100%;
+    height: auto;
+    text-align: center;
+  }
+
+  .AZ, .QS, .HQ {
+    width: 100%;
+    margin-left: 0;
+    height: auto;
+  }
+
+  .FG, .icon-card, .pov {
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  button {
+    margin-left: 0;
+  }
+      header img {
+    width: 80px;
+    height: auto;
+  }
+
+  header a {
+    display: inline-block;
+    font-size: 16px;
+    margin: 5px 8px;
+    text-align: center;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
 }
